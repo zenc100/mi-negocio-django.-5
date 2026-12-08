@@ -1,3 +1,4 @@
+
 from django.contrib import admin
 from .models import Categoria, Producto, Cliente
 
@@ -7,6 +8,7 @@ class CategoriaAdmin(admin.ModelAdmin):
     search_fields = ('nombre',)
     ordering = ('nombre',)
 
+
 @admin.register(Producto)
 class ProductoAdmin(admin.ModelAdmin):
     list_display = ('id', 'nombre', 'precio', 'stock', 'categoria', 'activo', 'fecha_creacion')
@@ -15,6 +17,7 @@ class ProductoAdmin(admin.ModelAdmin):
     list_editable = ('precio', 'stock', 'activo')
     ordering = ('nombre',)
     date_hierarchy = 'fecha_creacion'
+
 
 @admin.register(Cliente)
 class ClienteAdmin(admin.ModelAdmin):
