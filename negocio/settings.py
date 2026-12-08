@@ -22,7 +22,7 @@ DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 
 
 ALLOWED_HOSTS = [
-    'https://onrender.com',
+    '.onrender.com',
     'localhost',
     '127.0.0.1',
 ]
