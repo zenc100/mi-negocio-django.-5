@@ -17,7 +17,9 @@ SECRET_KEY = os.environ.get(
     'django-insecure-c&j3#1phrn$g(wtt3x227x-%zy82f8vayrh5#v5e*mj9h-%@lf'
 )
 
-DEBUG = os.environ.get('DEBUG', 'True') == 'True'
+# Así queda en False por defecto en Render:
+DEBUG = os.environ.get('DEBUG', 'False') == 'True'
+
 
 ALLOWED_HOSTS = [
     'https://onrender.com',
