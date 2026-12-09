@@ -18,7 +18,7 @@ SECRET_KEY = os.environ.get(
 )
 
 # Así queda en False por defecto en Render:
-DEBUG = os.environ.get('DEBUG', 'True') == 'True'
+DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 
 
 ALLOWED_HOSTS = [
